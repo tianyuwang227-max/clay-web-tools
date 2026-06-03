@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clay Web Tools</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="services.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="top-bar" aria-label="工具包头部">
+        <div>
+          <p class="eyebrow">个人网页工具包</p>
+          <h1>Clay Web Tools</h1>
+        </div>
+        <div class="tool-count" id="toolCount">0 个工具</div>
+      </section>
+
+      <section class="control-panel" aria-label="搜索与分类">
+        <label class="search-box" for="searchInput">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="搜索工具、用途或标签"
+            autocomplete="off"
+          />
+        </label>
+
+        <div
+          class="category-tabs"
+          id="categoryTabs"
+          role="tablist"
+          aria-label="工具分类"
+        ></div>
+      </section>
+
+      <section
+        class="data-alert hidden"
+        id="dataAlert"
+        aria-label="数据检查提醒"
+      ></section>
+
+      <section class="tools-grid" id="toolsGrid" aria-live="polite"></section>
+
+      <section class="empty-state hidden" id="emptyState">
+        <h2>没有找到匹配的工具</h2>
+        <p>换一个关键词试试。</p>
+      </section>
+    </main>
+  </body>
+</html>
